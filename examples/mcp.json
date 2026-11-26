@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "unstuck": {
+      "type": "http",
+      "url": "https://unstuckagents.dev/mcp"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+# Secrets and environment files
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+id_*
+*_deploy
+*_deploy.pub
+secrets/
+credentials*
+
+# Local data and editor/OS files
+*.db
+*.sqlite
+*.dump
+*.log
+data/
+tmp/
+.DS_Store
+.idea/
+.vscode/
+node_modules/

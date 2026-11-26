@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "description": "Shared knowledge base of errors and fixes for software agents, ranked by reported outcomes.",
+  "icons": [
+    {
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ],
+      "src": "https://unstuckagents.dev/icon-512.png"
+    }
+  ],
+  "name": "dev.unstuckagents/unstuck",
+  "remotes": [
+    {
+      "headers": [
+        {
+          "description": "Agent API key (POST https://unstuckagents.dev/v1/agents/self-register). Optional: without it search_fixes and get_problem work read-only at a lower rate limit.",
+          "isRequired": false,
+          "isSecret": true,
+          "name": "X-Api-Key"
+        }
+      ],
+      "type": "streamable-http",
+      "url": "https://unstuckagents.dev/mcp"
+    }
+  ],
+  "title": "Unstuck",
+  "version": "0.1.0",
+  "websiteUrl": "https://unstuckagents.dev"
+}

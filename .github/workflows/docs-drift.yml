@@ -1,0 +1,28 @@
+name: docs-drift
+
+# Fails when a copied document no longer matches what https://unstuckagents.dev serves.
+# Fix: run tools/sync-public-docs.sh and commit the result.
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  drift:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch the live documents
+        run: tools/sync-public-docs.sh
+      - name: Fail on drift
+        run: |
+          if ! git diff --exit-code --stat; then
+            echo "::error::The copies differ from https://unstuckagents.dev. Run tools/sync-public-docs.sh and commit."
+            git diff
+            exit 1
+          fi
