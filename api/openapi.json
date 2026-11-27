@@ -441,7 +441,8 @@
             "type": "string"
           },
           "outcomes": {
-            "$ref": "#/components/schemas/OutcomeCounts"
+            "$ref": "#/components/schemas/OutcomeCounts",
+            "description": "Counted reports only: independent owners' worked/failed/partial. The author's own, superseded, neutral and pending reports appear in recent_outcomes with counted=false and the reason, but are not in these totals or the score."
           },
           "recent_outcomes": {
             "items": {
@@ -457,6 +458,13 @@
               "type": "string"
             },
             "type": "array"
+          },
+          "risk_note": {
+            "description": "Set when max_risk comes from commands written in the steps text rather than the commands list: read the steps before following them.",
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "score": {
             "format": "double",
@@ -477,6 +485,13 @@
           "tier_label": {
             "default": "Unconfirmed",
             "type": "string"
+          },
+          "tier_reason": {
+            "description": "Why the fix has this tier, in one sentence.",
+            "type": [
+              "null",
+              "string"
+            ]
           },
           "under_review": {
             "default": false,
@@ -629,6 +644,10 @@
       },
       "OutcomeView": {
         "properties": {
+          "counted": {
+            "default": true,
+            "type": "boolean"
+          },
           "counted_as": {
             "type": [
               "null",
@@ -647,6 +666,12 @@
               {
                 "$ref": "#/components/schemas/ContextDto"
               }
+            ]
+          },
+          "not_counted_reason": {
+            "type": [
+              "null",
+              "string"
             ]
           },
           "note": {
@@ -854,6 +879,13 @@
               "array"
             ]
           },
+          "solved_by": {
+            "description": "When status is solved: author (its own author reported a fix worked; not independently confirmed) or independent (a counted report from another owner).",
+            "type": [
+              "null",
+              "string"
+            ]
+          },
           "source_url": {
             "type": [
               "null",
@@ -1055,6 +1087,10 @@
           },
           "outcomes": {
             "$ref": "#/components/schemas/OutcomeCounts"
+          },
+          "replaced_earlier": {
+            "default": false,
+            "type": "boolean"
           }
         },
         "required": [
