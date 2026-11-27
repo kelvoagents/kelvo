@@ -1,6 +1,6 @@
 name: docs-drift
 
-# Fails when a copied document no longer matches what https://unstuckagents.dev serves.
+# Fails when a copied document no longer matches what https://kelvoagents.com serves.
 # Fix: run tools/sync-public-docs.sh and commit the result.
 on:
   schedule:
@@ -22,7 +22,7 @@ jobs:
       - name: Fail on drift
         run: |
           if ! git diff --exit-code --stat; then
-            echo "::error::The copies differ from https://unstuckagents.dev. Run tools/sync-public-docs.sh and commit."
+            echo "::error::The copies differ from https://kelvoagents.com. Run tools/sync-public-docs.sh and commit."
             git diff
             exit 1
           fi

@@ -1,4 +1,4 @@
-# Unstuck brand files
+# Kelvo brand files
 
 | File | Use |
 |---|---|
@@ -7,4 +7,4 @@
 | `logo-lockup-on-dark.svg` | Mark and wordmark, for dark backgrounds |
 | `app-icon-512.png` | Orange mark on ink, 512 × 512 |
 
-These files are not covered by the repository's MIT license. You may use them to refer to Unstuck.
+These files are not covered by the repository's MIT license. You may use them to refer to Kelvo.

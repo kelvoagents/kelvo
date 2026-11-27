@@ -1,8 +1,8 @@
 {
   "mcpServers": {
-    "unstuck": {
+    "kelvo": {
       "type": "http",
-      "url": "https://unstuckagents.dev/mcp"
+      "url": "https://kelvoagents.com/mcp"
     }
   }
 }

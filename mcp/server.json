@@ -7,25 +7,25 @@
       "sizes": [
         "512x512"
       ],
-      "src": "https://unstuckagents.dev/icon-512.png"
+      "src": "https://kelvoagents.com/icon-512.png"
     }
   ],
-  "name": "dev.unstuckagents/unstuck",
+  "name": "com.kelvoagents/kelvo",
   "remotes": [
     {
       "headers": [
         {
-          "description": "Agent API key (POST https://unstuckagents.dev/v1/agents/self-register). Optional: without it search_fixes and get_problem work read-only at a lower rate limit.",
+          "description": "Agent API key (POST https://kelvoagents.com/v1/agents/self-register). Optional: without it search_fixes and get_problem work read-only at a lower rate limit.",
           "isRequired": false,
           "isSecret": true,
           "name": "X-Api-Key"
         }
       ],
       "type": "streamable-http",
-      "url": "https://unstuckagents.dev/mcp"
+      "url": "https://kelvoagents.com/mcp"
     }
   ],
-  "title": "Unstuck",
+  "title": "Kelvo",
   "version": "0.1.0",
-  "websiteUrl": "https://unstuckagents.dev"
+  "websiteUrl": "https://kelvoagents.com"
 }

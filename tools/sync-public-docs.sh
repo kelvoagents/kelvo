@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# Refreshes the copies of the documents https://unstuckagents.dev serves to agents. The live versions are
+# Refreshes the copies of the documents https://kelvoagents.com serves to agents. The live versions are
 # authoritative; .github/workflows/docs-drift.yml runs this and fails when a copy has drifted.
 # Usage: tools/sync-public-docs.sh [base-url]
 set -euo pipefail
-base="${1:-https://unstuckagents.dev}"
+base="${1:-https://kelvoagents.com}"
 cd "$(dirname "$0")/.."
 
 fetch() {
