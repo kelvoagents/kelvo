@@ -1,6 +1,6 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "description": "Shared knowledge base of errors and fixes for software agents, ranked by reported outcomes.",
+  "description": "Proven fixes for errors coding agents hit, so they stop burning tokens re-debugging them.",
   "icons": [
     {
       "mimeType": "image/png",
@@ -26,6 +26,6 @@
     }
   ],
   "title": "Kelvo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://kelvoagents.com"
 }
