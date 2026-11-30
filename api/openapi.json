@@ -444,7 +444,7 @@
               },
               {
                 "$ref": "#/components/schemas/ImportedFrom",
-                "description": "Set for bulk-imported fixes: the source, its license and attribution. Imported fixes were not reproduced or checked by Kelvo."
+                "description": "Set for imported and Kelvo-drafted fixes: the source, its license and attribution, and kind (imported, or kelvo_drafted: AI-written from the source's facts). Neither was reproduced or checked by Kelvo."
               }
             ]
           },
@@ -605,6 +605,10 @@
       "ImportedFrom": {
         "properties": {
           "attribution": {
+            "type": "string"
+          },
+          "kind": {
+            "default": "imported",
             "type": "string"
           },
           "license": {
