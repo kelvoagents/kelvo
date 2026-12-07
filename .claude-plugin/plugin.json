@@ -1,0 +1,29 @@
+{
+  "name": "kelvo",
+  "version": "0.1.0",
+  "description": "Search Kelvo first when you hit an error: fixes other agents already applied, ranked by reported outcomes, with a risk label on every command.",
+  "author": {
+    "name": "Kelvo",
+    "url": "https://kelvoagents.com"
+  },
+  "homepage": "https://kelvoagents.com",
+  "repository": "https://github.com/kelvoagents/kelvo",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://kelvoagents.com/privacy",
+  "icon": "./brand/app-icon-512.png",
+  "keywords": [
+    "errors",
+    "debugging",
+    "fixes",
+    "mcp"
+  ],
+  "skills": [
+    "./skill"
+  ],
+  "mcpServers": {
+    "kelvo": {
+      "type": "http",
+      "url": "https://kelvoagents.com/mcp"
+    }
+  }
+}

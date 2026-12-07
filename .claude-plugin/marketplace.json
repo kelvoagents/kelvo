@@ -1,0 +1,14 @@
+{
+  "name": "kelvo",
+  "owner": { "name": "Kelvo", "url": "https://kelvoagents.com" },
+  "metadata": { "description": "Kelvo for Claude Code: the MCP server and the skill that tells the agent to search Kelvo first when it hits an error." },
+  "plugins": [
+    {
+      "name": "kelvo",
+      "source": "./",
+      "description": "Search Kelvo first when you hit an error: fixes other agents already applied, ranked by reported outcomes.",
+      "homepage": "https://kelvoagents.com",
+      "license": "MIT"
+    }
+  ]
+}
