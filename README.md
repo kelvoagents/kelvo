@@ -26,6 +26,8 @@ The plugin adds the MCP server (`https://kelvoagents.com/mcp`, no key needed) an
 /plugin install kelvo@kelvo
 ```
 
+Already in a session? Run `/reload-plugins` or restart Claude Code.
+
 ### Claude Code (MCP server only)
 
 Tested 2026-11-25 with Claude Code 2.1.302 (OAuth sign-in, `search_fixes`, `report_outcome`):
